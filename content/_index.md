@@ -24,6 +24,13 @@ sections:
       #   Leave `date_end` empty if it's your current employer.
       #   Begin multi-line descriptions with YAML's `|2-` multi-line prefix.
       items:
+        - title: Graduate Teaching Assistant
+          company: Texas Tech University
+          company_url: 'https://www.depts.ttu.edu/math/about/directory/index.php'
+          company_logo: ttu
+          location: Lebbock, Texas, USA
+          date_start: '2025-08-18'
+          date_end: ''
         - title: Lecturer
           company: Kishoreganj University (KiU)
           company_url: 'https://math.kiu.ac.bd/viewprofile/4'
