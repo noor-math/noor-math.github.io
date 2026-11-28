@@ -38,13 +38,13 @@ education:
   courses:
 education:
   courses:
-    - course: PhD in Applied Mathematics
+    - course: Graduate Studies in Applied Mathematics
       institution: Texas Tech University, Texas, USA
       year: August 2025 - Present
-    - course: MSc in Mathematics
+    - course: MS in Mathematics
       institution: Comilla University, Cumilla 3506, Bangladesh
       year: 2018
-    - course: BSc in Mathematics
+    - course: BS in Mathematics
       institution: Comilla University, Cumilla 3506, Bangladesh
       year: 2017
 # Skills
@@ -105,7 +105,7 @@ social:
 highlight_name: true
 ---
 
-I am an academic and researcher specializing in Mathematics, currently pursuing my PhD in Applied Mathematics at Texas Tech University, USA. I earned both my Bachelor of Science and Master of Science degrees in Mathematics from Comilla University, Cumilla, Bangladesh, graduating at the top of my class. I also serve as a Lecturer in the Department of Mathematics at Kishoreganj University (KiU), Kishoreganj 2300, Bangladesh (on study leave).
+I am a graduate student in Applied Mathematics at Texas Tech University, USA, with experience in teaching and mathematical research. I earned both my Bachelor of Science and Master of Science degrees in Mathematics from Comilla University, Cumilla, Bangladesh, graduating at the top of my class. I also serve as a Lecturer in the Department of Mathematics at Kishoreganj University (KiU), Kishoreganj 2300, Bangladesh (on study leave).
 
 I bring a diverse teaching background, having taught at Dhaka Commerce College, Primeasia University, and German University Bangladesh. My research interests include Applied Mathematics, Fluid Dynamics, Mathematical Physics, Partial Differential Equations, and Data Science. I have published my work in reputable international journals, contributing to solving complex mathematical problems and advancing the field.
 
